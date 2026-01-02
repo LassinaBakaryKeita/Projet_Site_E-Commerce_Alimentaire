@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Organic Food Store - Healthy & Natural Products</title>
+    
+    <!-- Bootstrap 5 CSS pour le framework responsive -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!-- CSS personnalisé pour les styles spécifiques -->
+    <link href="style.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts pour la typographie -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Sirivennela&display=swap" rel="stylesheet">
+  </head>
+  
+  <body>
+    <!-- =========================================== -->
+    <!-- SECTION : NAVIGATION PRINCIPALE -->
+    <!-- Barre de navigation responsive avec menu hamburger -->
+    <!-- =========================================== -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+      <div class="container-fluid">
+        <!-- Logo de la marque -->
+        <a class="navbar-brand me-5 fw-bold" href="#">
+          <span class="brand-text">Organic</span>
+        </a>
+        
+        <!-- Bouton hamburger pour mobile (visible sur écrans < lg) -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <!-- Contenu du menu (s'effondre sur mobile) -->
+        <div class="collapse navbar-collapse" id="navbarMain">
+          <!-- Menu de navigation principal -->
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-4">
+            <li class="nav-item">
+              <a class="nav-link active fw-medium" aria-current="page" href="#">HOME</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-medium" href="#trending">TRENDING</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-medium" href="#organic">ORGANIC</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-medium" href="#store">STORE</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link fw-medium" href="#contact">CONTACT</a>
+            </li>
+          </ul>
+          
+          <!-- Formulaire de recherche -->
+          <form class="d-flex search-form" role="search">
+            <div class="input-group">
+              <input class="form-control search-input" type="search" placeholder="Search products..." aria-label="Search">
+              <button class="btn search-btn" type="submit">
+                <i class="fas fa-search"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </nav>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : HERO / BANNIÈRE PRINCIPALE -->
+    <!-- Section d'accueil avec message principal et appel à l'action -->
+    <!-- =========================================== -->
+    <section class="main-hero">
+      <div class="container">
+        <div class="row align-items-center min-vh-100">
+          <div class="col-lg-7 col-md-9 col-12 text-center text-lg-start">
+            <h1 class="hero-title mb-4">
+              Nature Has Always <span class="highlight">Cared For Us!</span>
+            </h1>
+            <p class="hero-subtitle mb-4">
+              Discover our selection of 100% organic products, grown naturally without pesticides or chemicals.
+            </p>
+            <button class="btn btn-primary btn-lg">
+              Discover Our Tips <i class="fas fa-arrow-right ms-2"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : PRODUITS PHARES -->
+    <!-- Affichage des 3 produits les plus populaires -->
+    <!-- =========================================== -->
+    <section class="featured-products py-5">
+      <div class="container">
+        <div class="row justify-content-center g-4">
+          <!-- Produit 1 : Mangue -->
+          <div class="col-lg-2 col-md-4 col-sm-6 col-8">
+            <div class="product-card text-center">
+              <div class="product-image-wrapper">
+                <img src="images/mangue.png" class="img-fluid product-image" alt="Organic Mango" loading="lazy">
+              </div>
+              <h3 class="product-name mt-3">MANGO</h3>
+              <p class="product-price">$4.99/kg</p>
+            </div>
+          </div>
+          
+          <!-- Produit 2 : Pomme -->
+          <div class="col-lg-2 col-md-4 col-sm-6 col-8">
+            <div class="product-card text-center">
+              <div class="product-image-wrapper">
+                <img src="images/pomme.png" class="img-fluid product-image" alt="Organic Apple" loading="lazy">
+              </div>
+              <h3 class="product-name mt-3">APPLE</h3>
+              <p class="product-price">$3.49/kg</p>
+            </div>
+          </div>
+          
+          <!-- Produit 3 : Banane -->
+          <div class="col-lg-2 col-md-4 col-sm-6 col-8">
+            <div class="product-card text-center">
+              <div class="product-image-wrapper">
+                <img src="images/banane.png" class="img-fluid product-image" alt="Organic Banana" loading="lazy">
+              </div>
+              <h3 class="product-name mt-3">BANANA</h3>
+              <p class="product-price">$2.99/kg</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : PRODUITS TENDANCES -->
+    <!-- Section avec 4 produits les plus tendances -->
+    <!-- =========================================== -->
+    <section id="trending" class="trending-products py-5 bg-light">
+      <div class="container">
+        <!-- En-tête de section -->
+        <div class="row text-center mb-5">
+          <div class="col-12">
+            <h2 class="section-title">What's Trending?</h2>
+            <p class="section-subtitle">Be Healthy With Organic Food</p>
+          </div>
+        </div>
+        
+        <!-- Grille de produits tendances -->
+        <div class="row g-4">
+          <!-- Produit 1 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/energy-food.png" class="card-img-top product-card-img" alt="Energy Food" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Energy Food</h5>
+                <p class="card-text text-muted">Organic energy boost</p>
+                <p class="card-price mt-auto fw-bold">$39.99</p>
+                <button class="btn btn-sm btn-outline-primary mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Produit 2 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/healthy-milk.png" class="card-img-top product-card-img" alt="Healthy Milk" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Healthy Milk</h5>
+                <p class="card-text text-muted">Fresh organic milk</p>
+                <p class="card-price mt-auto fw-bold">$52.00</p>
+                <button class="btn btn-sm btn-outline-primary mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Produit 3 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/refill-pack.png" class="card-img-top product-card-img" alt="Green Beans" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Green Beans</h5>
+                <p class="card-text text-muted">Fresh from the farm</p>
+                <p class="card-price mt-auto fw-bold">$45.60</p>
+                <button class="btn btn-sm btn-outline-primary mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Produit 4 -->
+          <div class="col-lg-3 col-md-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/chocolate.jpg" class="card-img-top product-card-img" alt="Chocolate Delight" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Chocolate Delight</h5>
+                <p class="card-text text-muted">Organic dark chocolate</p>
+                <p class="card-price mt-auto fw-bold">$26.50</p>
+                <button class="btn btn-sm btn-outline-primary mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Bouton "Voir plus" -->
+        <div class="text-center mt-5">
+          <button class="btn btn-primary px-5 py-3">
+            View More Products <i class="fas fa-chevron-right ms-2"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : SOCIÉTÉ BIO -->
+    <!-- Présentation des valeurs et produits bio -->
+    <!-- =========================================== -->
+    <section id="organic" class="organic-society py-5">
+      <div class="container">
+        <!-- En-tête de section -->
+        <div class="row text-center mb-5">
+          <div class="col-12">
+            <h2 class="section-title">Welcome To Our Organic Food Society</h2>
+            <p class="section-subtitle">Be Healthy Organic Food</p>
+          </div>
+        </div>
+        
+        <!-- Produits bio -->
+        <div class="row g-4">
+          <!-- Produit 1 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/orange.jpeg" class="card-img-top product-card-img" alt="Fresh Orange" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Fresh Orange</h5>
+                <p class="card-text text-muted">Vitamin C rich</p>
+                <p class="card-price mt-auto fw-bold">$13.33</p>
+                <button class="btn btn-sm btn-outline-primary mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Produit 2 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/hamburger.png" class="card-img-top product-card-img" alt="Organic Hamburger" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Organic Hamburger</h5>
+                <p class="card-text text-muted">100% beef</p>
+                <p class="card-price mt-auto fw-bold">$75.38</p>
+                <button class="btn btn-sm btn-outline-primary mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Produit 3 -->
+          <div class="col-lg-4 col-md-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/ananas.jpeg" class="card-img-top product-card-img" alt="Fresh Pineapple" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Fresh Pineapple</h5>
+                <p class="card-text text-muted">Sweet & juicy</p>
+                <p class="card-price mt-auto fw-bold">$12.63</p>
+                <button class="btn btn-sm btn-outline-primary mt-2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Bouton d'action -->
+        <div class="text-center mt-5">
+          <button class="btn btn-primary px-5 py-3">
+            Join Our Society <i class="fas fa-leaf ms-2"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : BOUTIQUE COMPLÈTE -->
+    <!-- Galerie complète des produits disponibles -->
+    <!-- =========================================== -->
+    <section id="store" class="store-section py-5">
+      <div class="container">
+        <!-- En-tête de section -->
+        <div class="row text-center mb-5">
+          <div class="col-12">
+            <h2 class="section-title">Explore Our Store</h2>
+            <p class="section-subtitle">Pick Your Product From Our Store</p>
+          </div>
+        </div>
+        
+        <!-- Grille de produits (12 produits) -->
+        <div class="row g-4">
+          <!-- Rangée 1 -->
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/milk.jpeg" class="card-img-top product-card-img" alt="Organic Milk" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Organic Milk</h5>
+                <p class="card-text text-muted">Fresh daily</p>
+                <p class="card-price mt-auto fw-bold">$13.33</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/flour.jpeg" class="card-img-top product-card-img" alt="Whole Wheat Flour" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Whole Wheat Flour</h5>
+                <p class="card-text text-muted">Stone ground</p>
+                <p class="card-price mt-auto fw-bold">$23.59</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/puregrain.jpeg" class="card-img-top product-card-img" alt="Pure Grain" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Pure Grain</h5>
+                <p class="card-text text-muted">Multigrain mix</p>
+                <p class="card-price mt-auto fw-bold">$11.23</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/frutorra.jpeg" class="card-img-top product-card-img" alt="Frutorra Cereal" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Frutorra Cereal</h5>
+                <p class="card-text text-muted">Fruit mix</p>
+                <p class="card-price mt-auto fw-bold">$9.33</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Rangée 2 -->
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/nusse.jpeg" class="card-img-top product-card-img" alt="Mixed Nuts" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Mixed Nuts</h5>
+                <p class="card-text text-muted">Unsalted</p>
+                <p class="card-price mt-auto fw-bold">$15.63</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/taj.jpeg" class="card-img-top product-card-img" alt="Taj Spices" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Taj Spices</h5>
+                <p class="card-text text-muted">Premium quality</p>
+                <p class="card-price mt-auto fw-bold">$33.75</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/almond.jpeg" class="card-img-top product-card-img" alt="Raw Almonds" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Raw Almonds</h5>
+                <p class="card-text text-muted">California grown</p>
+                <p class="card-price mt-auto fw-bold">$7.00</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/jdfh.jpeg" class="card-img-top product-card-img" alt="JDFH Product" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">JDFH Product</h5>
+                <p class="card-text text-muted">Special blend</p>
+                <p class="card-price mt-auto fw-bold">$15.25</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Rangée 3 -->
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/pinzones.jpeg" class="card-img-top product-card-img" alt="Pinzones" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Pinzones</h5>
+                <p class="card-text text-muted">Herbal tea</p>
+                <p class="card-price mt-auto fw-bold">$14.23</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/cardamom.jpeg" class="card-img-top product-card-img" alt="Cardamom" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Cardamom</h5>
+                <p class="card-text text-muted">Aromatic spice</p>
+                <p class="card-price mt-auto fw-bold">$23.50</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/nutroma.jpeg" class="card-img-top product-card-img" alt="Nutroma" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Nutroma</h5>
+                <p class="card-text text-muted">Nutritional supplement</p>
+                <p class="card-price mt-auto fw-bold">$11.96</p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card product-card-hover h-100 border-0 shadow-sm">
+              <img src="images/frutorra.jpeg" class="card-img-top product-card-img" alt="Frutorra Pack" loading="lazy">
+              <div class="card-body text-center d-flex flex-column">
+                <h5 class="card-title fw-semibold">Frutorra Pack</h5>
+                <p class="card-text text-muted">Family size</p>
+                <p class="card-price mt-auto fw-bold">$16.99</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Navigation de pagination (optionnelle) -->
+        <div class="text-center mt-5">
+          <nav aria-label="Page navigation">
+            <ul class="pagination justify-content-center">
+              <li class="page-item disabled">
+                <a class="page-link" href="#" tabindex="-1">Previous</a>
+              </li>
+              <li class="page-item active"><a class="page-link" href="#">1</a></li>
+              <li class="page-item"><a class="page-link" href="#">2</a></li>
+              <li class="page-item"><a class="page-link" href="#">3</a></li>
+              <li class="page-item">
+                <a class="page-link" href="#">Next</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </section>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : CALL TO ACTION / PRÉSENTATION -->
+    <!-- Section avec image de fond pour conversion -->
+    <!-- =========================================== -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="row align-items-center min-vh-80">
+          <div class="col-lg-8 col-md-10 col-12 text-center mx-auto">
+            <h1 class="cta-title mb-4">
+              Unlock Your Potential with <span class="highlight">Good Nutrition</span>
+            </h1>
+            <p class="cta-subtitle mb-4 lead">
+              Always Get Good Food from trusted organic sources. Your health is our priority.
+            </p>
+            <button class="btn btn-light btn-lg px-5 py-3">
+              Learn More From Us <i class="fas fa-book-open ms-2"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : FORMULAIRE DE CONTACT -->
+    <!-- Formulaire de contact responsive -->
+    <!-- =========================================== -->
+    <section id="contact" class="contact-section py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Always Be In Touch With Us</p>
+          </div>
+        </div>
+        
+        <div class="row justify-content-center">
+          <div class="col-lg-8 col-md-10">
+            <form class="contact-form p-4 p-md-5 shadow rounded-3 bg-white">
+              <div class="row g-3">
+                <!-- Prénom -->
+                <div class="col-md-6">
+                  <label for="firstName" class="form-label fw-semibold">First Name *</label>
+                  <input type="text" class="form-control form-control-lg" id="firstName" required placeholder="Enter your first name">
+                </div>
+                
+                <!-- Nom -->
+                <div class="col-md-6">
+                  <label for="lastName" class="form-label fw-semibold">Last Name *</label>
+                  <input type="text" class="form-control form-control-lg" id="lastName" required placeholder="Enter your last name">
+                </div>
+                
+                <!-- Email -->
+                <div class="col-12">
+                  <label for="email" class="form-label fw-semibold">Email Address *</label>
+                  <input type="email" class="form-control form-control-lg" id="email" required placeholder="Enter your email">
+                </div>
+                
+                <!-- Téléphone -->
+                <div class="col-12">
+                  <label for="phone" class="form-label fw-semibold">Phone Number</label>
+                  <input type="tel" class="form-control form-control-lg" id="phone" placeholder="Enter your phone number">
+                </div>
+                
+                <!-- Message -->
+                <div class="col-12">
+                  <label for="message" class="form-label fw-semibold">Message *</label>
+                  <textarea class="form-control form-control-lg" id="message" rows="5" required placeholder="How can we help you?"></textarea>
+                </div>
+                
+                <!-- Checkbox de consentement -->
+                <div class="col-12">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                    <label class="form-check-label" for="agreeTerms">
+                      I agree to the <a href="#" class="text-primary">terms and conditions</a> and <a href="#" class="text-primary">privacy policy</a>
+                    </label>
+                  </div>
+                </div>
+                
+                <!-- Bouton d'envoi -->
+                <div class="col-12 text-center mt-4">
+                  <button type="submit" class="btn btn-primary btn-lg px-5 py-3">
+                    Send Message <i class="fas fa-paper-plane ms-2"></i>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- =========================================== -->
+    <!-- SECTION : PIED DE PAGE -->
+    <!-- Footer avec liens et newsletter -->
+    <!-- =========================================== -->
+    <footer class="footer-section bg-dark text-white pt-5 pb-4">
+      <div class="container">
+        <!-- Newsletter -->
+        <div class="row justify-content-center mb-5">
+          <div class="col-lg-6 col-md-8 text-center">
+            <h3 class="footer-title mb-3">Join Our Organic Community</h3>
+            <p class="footer-subtitle mb-4">Get exclusive offers and health tips</p>
+            <form class="newsletter-form">
+              <div class="input-group input-group-lg">
+                <input type="email" class="form-control" placeholder="Enter your email address" aria-label="Email" required>
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+              </div>
+            </form>
+          </div>
+        </div>
+        
+        <!-- Liens du footer -->
+        <div class="row g-4">
+          <!-- Customer Care -->
+          <div class="col-lg-3 col-md-6">
+            <h4 class="footer-heading mb-4">CUSTOMER CARE</h4>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="#" class="footer-link">Regular Support</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">On Time Delivery</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Always Care Service</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Return Policy</a></li>
+            </ul>
+          </div>
+          
+          <!-- FAQ's -->
+          <div class="col-lg-3 col-md-6">
+            <h4 class="footer-heading mb-4">FAQ's</h4>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="#" class="footer-link">No E-Charges</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Shopping & Delivery</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Organic Certification</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Quality Guarantee</a></li>
+            </ul>
+          </div>
+          
+          <!-- Our Company -->
+          <div class="col-lg-3 col-md-6">
+            <h4 class="footer-heading mb-4">OUR COMPANY</h4>
+            <ul class="list-unstyled">
+              <li class="mb-2"><a href="#" class="footer-link">About Us</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">New Products</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">All Products</a></li>
+              <li class="mb-2"><a href="#" class="footer-link">Careers</a></li>
+            </ul>
+          </div>
+          
+          <!-- Social Media -->
+          <div class="col-lg-3 col-md-6">
+            <h4 class="footer-heading mb-4">FOLLOW US</h4>
+            <div class="social-icons mb-4">
+              <a href="#" class="social-icon me-3" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" class="social-icon me-3" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" class="social-icon me-3" aria-label="Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+            <p class="mb-2"><i class="fas fa-map-marker-alt me-2"></i> 123 Organic Street, Green City</p>
+            <p class="mb-2"><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</p>
+            <p class="mb-0"><i class="fas fa-envelope me-2"></i> info@organicstore.com</p>
+          </div>
+        </div>
+        
+        <!-- Copyright -->
+        <div class="row mt-5">
+          <div class="col-12 text-center">
+            <hr class="mb-4">
+            <p class="mb-0">&copy; 2026 Organic Store. All rights reserved. | Designed by  Lassina Bakary Keïta <i class="fas fa-heart text-danger"></i></p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    
+    <!-- =========================================== -->
+    <!-- SCRIPTS JAVASCRIPT -->
+    <!-- Bootstrap 5 JS Bundle avec Popper -->
+    <!-- =========================================== -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+    <!-- JavaScript personalisé-->
+    <script src="script.js"></script>
+   
+    
+  </body>
+</html>
